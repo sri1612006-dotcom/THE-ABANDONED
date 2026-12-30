@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #000;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+canvas {
+    display: block;
+}
+
+.screen {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background:
+        radial-gradient(ellipse, rgba(45,0,0,.3), #000 75%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.screen h1 {
+    font-size: clamp(38px, 8vw, 85px);
+    color: #b30000;
+    letter-spacing: 8px;
+    text-shadow: 0 0 25px red;
+    animation: flicker 3s infinite;
+}
+
+.screen p {
+    margin: 15px;
+    color: #aaa;
+    letter-spacing: 3px;
+}
+
+.story {
+    max-width: 500px;
+    line-height: 1.8;
+}
+
+button {
+    margin-top: 30px;
+    padding: 15px 45px;
+    background: #640000;
+    color: white;
+    border: 1px solid #a00;
+    font-size: 17px;
+    cursor: pointer;
+    letter-spacing: 3px;
+    transition: .3s;
+}
+
+button:hover {
+    background: #bd0000;
+    box-shadow: 0 0 25px red;
+}
+
+.hint {
+    font-size: 12px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#hud {
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.stats {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    text-shadow: 0 0 5px red;
+}
+
+#objective {
+    position: absolute;
+    top: 65px;
+    left: 20px;
+    color: #e0b4b4;
+}
+
+#message {
+    position: absolute;
+    bottom: 18%;
+    width: 100%;
+    text-align: center;
+    color: #ff4444;
+    font-size: 20px;
+    text-shadow: 0 0 10px red;
+}
+
+#crosshair {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 25px;
+}
+
+#controls {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+}
+
+@keyframes flicker {
+    0%, 18%, 22%, 60%, 64%, 100% {
+        opacity: 1;
+    }
+    20%, 62% {
+        opacity: .5;
+    }
+}

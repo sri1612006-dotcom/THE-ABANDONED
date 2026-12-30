@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE ABANDONED - Escape from Darkness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu" class="screen">
+        <h1>THE ABANDONED</h1>
+        <p>ESCAPE FROM DARKNESS</p>
+        <p class="story">
+            You woke up inside an abandoned mansion.
+            Find the three keys and escape before
+            the creature finds you.
+        </p>
+        <button id="startBtn">START GAME</button>
+        <p class="hint">Use headphones for the best experience.</p>
+    </div>
+
+    <div id="hud" class="hidden">
+        <div class="stats">
+            <span>HEALTH: <b id="health">100</b></span>
+            <span>STAMINA: <b id="stamina">100</b></span>
+            <span>BATTERY: <b id="battery">100</b>%</span>
+            <span>KEYS: <b id="keys">0 / 3</b></span>
+        </div>
+        <div id="objective">OBJECTIVE: FIND 3 KEYS</div>
+        <div id="message"></div>
+        <div id="crosshair">+</div>
+        <div id="controls">WASD: Move | SHIFT: Run | CTRL: Crouch | F: Flashlight | E: Interact | ESC: Pause</div>
+    </div>
+
+    <div id="endScreen" class="screen hidden">
+        <h1 id="endTitle">GAME OVER</h1>
+        <p id="endMessage">The darkness has consumed you.</p>
+        <button id="restartBtn">PLAY AGAIN</button>
+    </div>
+
+    <script type="module" src="game.js"></script>
+</body>
+</html>
